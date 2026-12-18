@@ -69,7 +69,7 @@ deposits and targets - Interactive year, quarter and zone filters
 
 **Screenshot:**
 
-![Deposit vs Targets Dashboard](images/page-1-deposit-vs-targets.png)
+<img width="1451" height="756" alt="image" src="https://github.com/user-attachments/assets/8d646cc2-ac60-4256-877c-13c9af3979f0" />
 
 ### 2. Loan Portfolio
 
@@ -83,7 +83,7 @@ City-wise map - Loan Portfolio Summary matrix
 
 **Screenshot:**
 
-![Loan Portfolio Dashboard](images/page-2-loan-portfolio.png)
+<img width="1456" height="818" alt="image" src="https://github.com/user-attachments/assets/4d2652dc-3f73-4410-ad51-667ba34c740e" />
 
 ### 3. Branch Performance
 
@@ -96,7 +96,7 @@ map - Branch Performance Summary matrix - Year, zone and region filters
 
 **Screenshot:**
 
-![Branch Performance Dashboard](images/page-3-branch-performance.png)
+<img width="1437" height="811" alt="image" src="https://github.com/user-attachments/assets/32d2f71b-59b4-4843-8e44-630a3d63b552" />
 
 ## ✨ Key Features
 
@@ -111,8 +111,8 @@ map - Branch Performance Summary matrix - Year, zone and region filters
 ## ▶️ Project Demo
 
 Add your project demonstration video link here:
+"C:\Users\minaxi\Videos\PR3 POWERBI.mp4"
 
-**[Watch the Banking Analytics Dashboard Demo](YOUR_VIDEO_LINK_HERE)**
 
 ## 📁 Suggested Repository Structure
 
@@ -143,8 +143,7 @@ upload.*
 ## 👩‍💻 Developed By
 
 **Minakshi Choudhari**\
-BCA -- 2nd Year\
-**S.S. Agrawal College**
+
 
 ------------------------------------------------------------------------
 
